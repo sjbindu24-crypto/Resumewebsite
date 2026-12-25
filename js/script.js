@@ -1,7 +1,7 @@
 
 $(document).ready(function () {
 
-    // Welcome heading animation
+    // Home page welcome animation
     $(".hero h2").hide().fadeIn(1500);
 
     // Smooth scrolling
@@ -17,10 +17,12 @@ $(document).ready(function () {
         }
     });
 
-    // Active navigation link
+    // Highlight active navigation link
     $("nav a").each(function () {
         if (this.href === window.location.href) {
             $(this).addClass("active");
+        } else {
+            $(this).removeClass("active");
         }
     });
 
@@ -33,10 +35,5 @@ $(document).ready(function () {
             $(this).css("transform", "translateY(0)");
         }
     );
-
-    // Download button message
-    $(".btn[download]").click(function () {
-        console.log("Download started");
-    });
 
 });

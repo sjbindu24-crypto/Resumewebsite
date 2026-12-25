@@ -6,11 +6,13 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f4f7fb;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
     color: #333;
     line-height: 1.7;
 }
+
+/* Header */
 
 header {
     background: linear-gradient(135deg, #102a43, #176b87);
@@ -21,10 +23,17 @@ header {
 
 header h1 {
     font-size: 36px;
+    margin-bottom: 5px;
 }
 
+header p {
+    font-size: 17px;
+}
+
+/* Navigation */
+
 nav {
-    margin-top: 20px;
+    margin-top: 22px;
 }
 
 nav a {
@@ -39,9 +48,11 @@ nav a {
 
 nav a:hover,
 nav a.active {
-    background: white;
+    background-color: white;
     color: #176b87;
 }
+
+/* Hero */
 
 .hero {
     min-height: 350px;
@@ -53,7 +64,7 @@ nav a.active {
     padding: 50px 20px;
 }
 
-.hero div {
+.hero-content {
     max-width: 750px;
 }
 
@@ -68,13 +79,15 @@ nav a.active {
     margin-bottom: 15px;
 }
 
+/* Main Container */
+
 .container {
     max-width: 1000px;
     margin: 35px auto;
     padding: 30px;
-    background: white;
+    background-color: white;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
 }
 
 .container h2 {
@@ -83,6 +96,8 @@ nav a.active {
     border-bottom: 2px solid #dceef5;
     padding-bottom: 8px;
 }
+
+/* Cards */
 
 .cards {
     display: flex;
@@ -93,11 +108,12 @@ nav a.active {
 .card {
     flex: 1;
     min-width: 220px;
-    background: #edf5fa;
+    background-color: #edf5fa;
     padding: 22px;
     border-radius: 10px;
     border-left: 5px solid #176b87;
     margin-top: 10px;
+    transition: transform 0.3s;
 }
 
 .card h3 {
@@ -105,34 +121,38 @@ nav a.active {
     margin-bottom: 10px;
 }
 
+/* Buttons */
+
 .btn {
     display: inline-block;
-    background: #176b87;
+    background-color: #176b87;
     color: white;
     text-decoration: none;
-    border: none;
     padding: 12px 25px;
     margin: 10px 5px;
     border-radius: 25px;
-    font-size: 15px;
-    cursor: pointer;
+    transition: 0.3s;
 }
 
 .btn:hover {
-    background: #102a43;
+    background-color: #102a43;
 }
 
 .btn.secondary {
-    background: #102a43;
+    background-color: #102a43;
 }
 
-.btn.secondary:hover {
-    background: #176b87;
-}
+/* Links */
 
 a {
     color: #176b87;
 }
+
+nav a {
+    color: white;
+}
+
+/* Tables */
 
 table {
     width: 100%;
@@ -147,13 +167,15 @@ th, td {
 }
 
 th {
-    background: #176b87;
+    background-color: #176b87;
     color: white;
 }
 
 tr:nth-child(even) {
-    background: #edf5fa;
+    background-color: #edf5fa;
 }
+
+/* Sections */
 
 section {
     margin-bottom: 25px;
@@ -167,29 +189,27 @@ li {
     margin-bottom: 8px;
 }
 
-.center {
-    text-align: center;
-    margin-top: 25px;
-}
+/* Signature */
 
 .signature {
     margin-top: 35px;
     text-align: right;
 }
 
-.download-section {
-    text-align: center;
-}
+/* Footer */
 
 footer {
-    background: #102a43;
+    background-color: #102a43;
     color: white;
     text-align: center;
     padding: 20px;
     margin-top: 40px;
 }
 
+/* Responsive Design */
+
 @media (max-width: 600px) {
+
     header h1 {
         font-size: 28px;
     }
@@ -218,31 +238,5 @@ footer {
 
     th, td {
         padding: 8px;
-    }
-}
-
-@media print {
-    body {
-        background: white;
-        color: black;
-    }
-
-    header {
-        background: white;
-        color: black;
-    }
-
-    nav, footer, button, .btn {
-        display: none !important;
-    }
-
-    .container {
-        box-shadow: none;
-        margin: 10px auto;
-    }
-
-    th {
-        background: #ddd !important;
-        color: black !important;
     }
 }
