@@ -1,35 +1,42 @@
 
-$(document).ready(function() {
+$(document).ready(function () {
 
-    // Contact form validation
+    // Home page welcome animation
+    $(".hero h2").hide().fadeIn(1500);
 
-    $("#contactForm").submit(function(event) {
-
+    // Smooth scrolling
+    $("a[href^='#']").on("click", function (event) {
         event.preventDefault();
 
-        let name = $("#name").val().trim();
-        let email = $("#email").val().trim();
-        let message = $("#message").val().trim();
+        let target = $($(this).attr("href"));
 
-        if (name === "" || email === "" || message === "") {
-
-            $("#result")
-                .text("Please fill all the fields.")
-                .css("color", "red");
-
-        } else {
-
-            $("#result")
-                .text("Thank you! Your form is validated successfully.")
-                .css("color", "green");
-
-            $("#contactForm")[0].reset();
+        if (target.length) {
+            $("html, body").animate({
+                scrollTop: target.offset().top
+            }, 800);
         }
-
     });
 
-    // Welcome message in console
+    // Highlight navigation link
+    $("nav a").each(function () {
+        if (this.href === window.location.href) {
+            $(this).addClass("active");
+        }
+    });
 
-    console.log("Welcome to Bindu's Portfolio Website!");
+    // Card hover effect
+    $(".card").hover(
+        function () {
+            $(this).css("transform", "translateY(-5px)");
+        },
+        function () {
+            $(this).css("transform", "translateY(0)");
+        }
+    );
+
+    // Print resume or biodata
+    $(".printBtn").click(function () {
+        window.print();
+    });
 
 });
