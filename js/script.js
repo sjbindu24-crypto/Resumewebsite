@@ -1,7 +1,7 @@
 
 $(document).ready(function () {
 
-    // Home page welcome animation
+    // Welcome heading animation
     $(".hero h2").hide().fadeIn(1500);
 
     // Smooth scrolling
@@ -17,7 +17,7 @@ $(document).ready(function () {
         }
     });
 
-    // Highlight navigation link
+    // Active navigation link
     $("nav a").each(function () {
         if (this.href === window.location.href) {
             $(this).addClass("active");
@@ -34,9 +34,9 @@ $(document).ready(function () {
         }
     );
 
-    // Print resume or biodata
-    $(".printBtn").click(function () {
-        window.print();
+    // Download button message
+    $(".btn[download]").click(function () {
+        console.log("Download started");
     });
 
 });
